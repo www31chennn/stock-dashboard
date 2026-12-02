@@ -1,12 +1,7 @@
 {
-  "cash": 8357.012016296387,
+  "cash": 6494.012016296387,
   "initial": 200000,
   "positions": {
-    "2228": {
-      "shares": 1000,
-      "avg_cost": 68.0,
-      "name": "劍麟"
-    },
     "1524": {
       "shares": 1000,
       "avg_cost": 26.200000762939453,
@@ -26,6 +21,11 @@
       "shares": 1000,
       "avg_cost": 15.75,
       "name": "富威電力"
+    },
+    "1582": {
+      "shares": 1000,
+      "avg_cost": 63.099998474121094,
+      "name": "信錦"
     }
   },
   "trade_log": [
@@ -1572,6 +1572,35 @@
       "total": 15772.0,
       "trigger": "技術訊號：RSI=29.7 超賣（< 30）、成交量放大 2.6x（買訊確認）",
       "confidence": 45
+    },
+    {
+      "datetime": "2026-12-02 06:24:32",
+      "action": "SELL",
+      "stock_id": "2228",
+      "name": "劍麟",
+      "price": 61.599998474121094,
+      "shares": 1000,
+      "amount": 61599.998474121094,
+      "fee": 88,
+      "tax": 185,
+      "net": 61326.998474121094,
+      "avg_cost": 68.0,
+      "pnl": -6673.0,
+      "pnl_pct": -9.81,
+      "trigger": "停損觸發（跌幅 -9.4%）"
+    },
+    {
+      "datetime": "2026-12-02 06:24:32",
+      "action": "BUY",
+      "stock_id": "1582",
+      "name": "信錦",
+      "price": 63.099998474121094,
+      "shares": 1000,
+      "amount": 63099.998474121094,
+      "fee": 90,
+      "total": 63189.998474121094,
+      "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、成交量放大 2.7x（買訊確認）",
+      "confidence": 50
     }
   ],
   "daily_log": [
@@ -11300,6 +11329,66 @@
           "avg_cost": 15.75,
           "market_price": 15.75,
           "market_value": 15750.0,
+          "unrealized": 0.0,
+          "unrealized_pct": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "cash": 6494.0,
+      "market_value": 177450.0,
+      "total_assets": 183944.0,
+      "total_pnl": -16056.0,
+      "total_pnl_pct": -8.03,
+      "positions_detail": [
+        {
+          "stock_id": "1524",
+          "name": "耿鼎",
+          "shares": 1000,
+          "avg_cost": 26.200000762939453,
+          "market_price": 25.0,
+          "market_value": 25000.0,
+          "unrealized": -1200.0,
+          "unrealized_pct": -4.58
+        },
+        {
+          "stock_id": "1708",
+          "name": "東鹼",
+          "shares": 1000,
+          "avg_cost": 46.79999923706055,
+          "market_price": 45.5,
+          "market_value": 45500.0,
+          "unrealized": -1300.0,
+          "unrealized_pct": -2.78
+        },
+        {
+          "stock_id": "2023",
+          "name": "燁輝",
+          "shares": 2000,
+          "avg_cost": 13.199999809265137,
+          "market_price": 13.649999618530273,
+          "market_value": 27300.0,
+          "unrealized": 900.0,
+          "unrealized_pct": 3.41
+        },
+        {
+          "stock_id": "6994",
+          "name": "富威電力",
+          "shares": 1000,
+          "avg_cost": 15.75,
+          "market_price": 16.549999237060547,
+          "market_value": 16550.0,
+          "unrealized": 800.0,
+          "unrealized_pct": 5.08
+        },
+        {
+          "stock_id": "1582",
+          "name": "信錦",
+          "shares": 1000,
+          "avg_cost": 63.099998474121094,
+          "market_price": 63.099998474121094,
+          "market_value": 63100.0,
           "unrealized": 0.0,
           "unrealized_pct": 0.0
         }
