@@ -11631,6 +11631,66 @@
           "unrealized_pct": 0.0
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "cash": 31204.0,
+      "market_value": NaN,
+      "total_assets": NaN,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN,
+      "positions_detail": [
+        {
+          "stock_id": "1708",
+          "name": "東鹼",
+          "shares": 1000,
+          "avg_cost": 46.79999923706055,
+          "market_price": NaN,
+          "market_value": NaN,
+          "unrealized": NaN,
+          "unrealized_pct": NaN
+        },
+        {
+          "stock_id": "2023",
+          "name": "燁輝",
+          "shares": 2000,
+          "avg_cost": 13.199999809265137,
+          "market_price": NaN,
+          "market_value": NaN,
+          "unrealized": NaN,
+          "unrealized_pct": NaN
+        },
+        {
+          "stock_id": "6994",
+          "name": "富威電力",
+          "shares": 1000,
+          "avg_cost": 15.75,
+          "market_price": NaN,
+          "market_value": NaN,
+          "unrealized": NaN,
+          "unrealized_pct": NaN
+        },
+        {
+          "stock_id": "2497",
+          "name": "怡利電",
+          "shares": 1000,
+          "avg_cost": 36.04999923706055,
+          "market_price": NaN,
+          "market_value": NaN,
+          "unrealized": NaN,
+          "unrealized_pct": NaN
+        },
+        {
+          "stock_id": "3051",
+          "name": "力特",
+          "shares": 1000,
+          "avg_cost": 20.399999618530273,
+          "market_price": NaN,
+          "market_value": NaN,
+          "unrealized": NaN,
+          "unrealized_pct": NaN
+        }
+      ]
     }
   ]
 }
