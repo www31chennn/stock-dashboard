@@ -1,5 +1,5 @@
 {
-  "cash": 31204.013542175293,
+  "cash": 29111.014686584473,
   "initial": 200000,
   "positions": {
     "1708": {
@@ -22,10 +22,10 @@
       "avg_cost": 36.04999923706055,
       "name": "怡利電"
     },
-    "3051": {
-      "shares": 1000,
-      "avg_cost": 20.399999618530273,
-      "name": "力特"
+    "2405": {
+      "shares": 2000,
+      "avg_cost": 12.949999809265137,
+      "name": "輔信"
     }
   },
   "trade_log": [
@@ -1658,6 +1658,35 @@
       "fee": 29,
       "total": 20428.999618530273,
       "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、成交量放大 9.8x（買訊確認）",
+      "confidence": 50
+    },
+    {
+      "datetime": "2026-12-09 23:51:18",
+      "action": "SELL",
+      "stock_id": "3051",
+      "name": "力特",
+      "price": 23.950000762939453,
+      "shares": 1000,
+      "amount": 23950.000762939453,
+      "fee": 34,
+      "tax": 72,
+      "net": 23844.000762939453,
+      "avg_cost": 20.399999618530273,
+      "pnl": 3444.0,
+      "pnl_pct": 16.88,
+      "trigger": "停利觸發（漲幅 17.4%）"
+    },
+    {
+      "datetime": "2026-12-09 23:51:18",
+      "action": "BUY",
+      "stock_id": "2405",
+      "name": "輔信",
+      "price": 12.949999809265137,
+      "shares": 2000,
+      "amount": 25899.999618530273,
+      "fee": 37,
+      "total": 25936.999618530273,
+      "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、成交量放大 1.7x（買訊確認）",
       "confidence": 50
     }
   ],
@@ -11689,6 +11718,66 @@
           "market_value": NaN,
           "unrealized": NaN,
           "unrealized_pct": NaN
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "cash": 29111.0,
+      "market_value": 146850.0,
+      "total_assets": 175961.0,
+      "total_pnl": -24039.0,
+      "total_pnl_pct": -12.02,
+      "positions_detail": [
+        {
+          "stock_id": "1708",
+          "name": "東鹼",
+          "shares": 1000,
+          "avg_cost": 46.79999923706055,
+          "market_price": 45.25,
+          "market_value": 45250.0,
+          "unrealized": -1550.0,
+          "unrealized_pct": -3.31
+        },
+        {
+          "stock_id": "2023",
+          "name": "燁輝",
+          "shares": 2000,
+          "avg_cost": 13.199999809265137,
+          "market_price": 13.699999809265137,
+          "market_value": 27400.0,
+          "unrealized": 1000.0,
+          "unrealized_pct": 3.79
+        },
+        {
+          "stock_id": "6994",
+          "name": "富威電力",
+          "shares": 1000,
+          "avg_cost": 15.75,
+          "market_price": 14.800000190734863,
+          "market_value": 14800.0,
+          "unrealized": -950.0,
+          "unrealized_pct": -6.03
+        },
+        {
+          "stock_id": "2497",
+          "name": "怡利電",
+          "shares": 1000,
+          "avg_cost": 36.04999923706055,
+          "market_price": 33.5,
+          "market_value": 33500.0,
+          "unrealized": -2550.0,
+          "unrealized_pct": -7.07
+        },
+        {
+          "stock_id": "2405",
+          "name": "輔信",
+          "shares": 2000,
+          "avg_cost": 12.949999809265137,
+          "market_price": 12.949999809265137,
+          "market_value": 25900.0,
+          "unrealized": 0.0,
+          "unrealized_pct": 0.0
         }
       ]
     }

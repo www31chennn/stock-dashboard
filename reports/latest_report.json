@@ -1,416 +1,850 @@
 {
-  "generated_at": "2026-12-08 21:00:41",
+  "generated_at": "2026-12-09 23:46:24",
   "summary": {
-    "date": "2026-12-08",
-    "cash": 31204.0,
-    "market_value": NaN,
-    "total_assets": NaN,
-    "total_pnl": NaN,
-    "total_pnl_pct": NaN,
+    "date": "2026-12-09",
+    "cash": 29111.0,
+    "market_value": 146850.0,
+    "total_assets": 175961.0,
+    "total_pnl": -24039.0,
+    "total_pnl_pct": -12.02,
     "positions_detail": [
       {
         "stock_id": "1708",
         "name": "東鹼",
         "shares": 1000,
         "avg_cost": 46.79999923706055,
-        "market_price": NaN,
-        "market_value": NaN,
-        "unrealized": NaN,
-        "unrealized_pct": NaN
+        "market_price": 45.25,
+        "market_value": 45250.0,
+        "unrealized": -1550.0,
+        "unrealized_pct": -3.31
       },
       {
         "stock_id": "2023",
         "name": "燁輝",
         "shares": 2000,
         "avg_cost": 13.199999809265137,
-        "market_price": NaN,
-        "market_value": NaN,
-        "unrealized": NaN,
-        "unrealized_pct": NaN
+        "market_price": 13.699999809265137,
+        "market_value": 27400.0,
+        "unrealized": 1000.0,
+        "unrealized_pct": 3.79
       },
       {
         "stock_id": "6994",
         "name": "富威電力",
         "shares": 1000,
         "avg_cost": 15.75,
-        "market_price": NaN,
-        "market_value": NaN,
-        "unrealized": NaN,
-        "unrealized_pct": NaN
+        "market_price": 14.800000190734863,
+        "market_value": 14800.0,
+        "unrealized": -950.0,
+        "unrealized_pct": -6.03
       },
       {
         "stock_id": "2497",
         "name": "怡利電",
         "shares": 1000,
         "avg_cost": 36.04999923706055,
-        "market_price": NaN,
-        "market_value": NaN,
-        "unrealized": NaN,
-        "unrealized_pct": NaN
+        "market_price": 33.5,
+        "market_value": 33500.0,
+        "unrealized": -2550.0,
+        "unrealized_pct": -7.07
       },
       {
-        "stock_id": "3051",
-        "name": "力特",
-        "shares": 1000,
-        "avg_cost": 20.399999618530273,
-        "market_price": NaN,
-        "market_value": NaN,
-        "unrealized": NaN,
-        "unrealized_pct": NaN
+        "stock_id": "2405",
+        "name": "輔信",
+        "shares": 2000,
+        "avg_cost": 12.949999809265137,
+        "market_price": 12.949999809265137,
+        "market_value": 25900.0,
+        "unrealized": 0.0,
+        "unrealized_pct": 0.0
       }
     ]
   },
-  "trades_today": [],
-  "screened_total": 303,
+  "trades_today": [
+    {
+      "datetime": "2026-12-09 23:51:18",
+      "action": "SELL",
+      "stock_id": "3051",
+      "name": "力特",
+      "price": 23.950000762939453,
+      "shares": 1000,
+      "amount": 23950.000762939453,
+      "fee": 34,
+      "tax": 72,
+      "net": 23844.000762939453,
+      "avg_cost": 20.399999618530273,
+      "pnl": 3444.0,
+      "pnl_pct": 16.88,
+      "trigger": "停利觸發（漲幅 17.4%）"
+    },
+    {
+      "datetime": "2026-12-09 23:51:18",
+      "action": "BUY",
+      "stock_id": "2405",
+      "name": "輔信",
+      "price": 12.949999809265137,
+      "shares": 2000,
+      "amount": 25899.999618530273,
+      "fee": 37,
+      "total": 25936.999618530273,
+      "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、成交量放大 1.7x（買訊確認）",
+      "confidence": 50
+    }
+  ],
+  "screened_total": 288,
   "all_signals": {
+    "2254": {
+      "action": "SELL",
+      "confidence": 50,
+      "price": 122.5,
+      "rsi": 90.3225806451613,
+      "ma5": 116.8,
+      "ma20": 112.0,
+      "bb_upper": 119.10077831167706,
+      "bb_lower": 104.89922168832294,
+      "vol_ratio": 0.7858954476463978,
+      "reason": [
+        "RSI=90.3 超買（> 70）",
+        "股價碰觸布林上軌（超買回落訊號）"
+      ],
+      "name": "巨鎧精密-創"
+    },
+    "2330": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 2113.0,
+      "rsi": 51.2820424245831,
+      "ma5": 2185.759033203125,
+      "ma20": 2188.749127197266,
+      "bb_upper": 2385.9156691247904,
+      "bb_lower": 1991.5825852697412,
+      "vol_ratio": 0.596723959943839,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "台積電"
+    },
+    "2352": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 25.600000381469727,
+      "rsi": 51.98238314837365,
+      "ma5": 25.75999984741211,
+      "ma20": 25.612499904632568,
+      "bb_upper": 27.91921152875527,
+      "bb_lower": 23.305788280509866,
+      "vol_ratio": 0.27729890856231193,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "佳世達"
+    },
+    "2353": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 28.0,
+      "rsi": 51.78570942002989,
+      "ma5": 28.259999465942382,
+      "ma20": 28.189999961853026,
+      "bb_upper": 29.884138448447647,
+      "bb_lower": 26.495861475258405,
+      "vol_ratio": 0.32360677541866156,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "宏碁"
+    },
+    "2395": {
+      "action": "SELL",
+      "confidence": 50,
+      "price": 673.0,
+      "rsi": 67.86786786786786,
+      "ma5": 637.2,
+      "ma20": 596.05,
+      "bb_upper": 671.7014862274436,
+      "bb_lower": 520.3985137725563,
+      "vol_ratio": 2.4763571017138957,
+      "reason": [
+        "RSI=67.9 偏高（> 60）",
+        "股價碰觸布林上軌（超買回落訊號）",
+        "成交量放大 2.5x（賣訊確認）"
+      ],
+      "name": "研華"
+    },
+    "2405": {
+      "action": "BUY",
+      "confidence": 50,
+      "price": 12.949999809265137,
+      "rsi": 55.17241243233189,
+      "ma5": 12.679999923706054,
+      "ma20": 12.585000038146973,
+      "bb_upper": 14.287969635254594,
+      "bb_lower": 10.882030441039351,
+      "vol_ratio": 1.7432719788167528,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）",
+        "成交量放大 1.7x（買訊確認）"
+      ],
+      "name": "輔信"
+    },
+    "2406": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 24.100000381469727,
+      "rsi": 47.81144915207759,
+      "ma5": 25.4,
+      "ma20": 25.617499923706056,
+      "bb_upper": 29.787224915013823,
+      "bb_lower": 21.44777493239829,
+      "vol_ratio": 0.31175216218994456,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "國碩"
+    },
+    "2426": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 63.20000076293945,
+      "rsi": 52.81837164076775,
+      "ma5": 64.63999938964844,
+      "ma20": 64.56999988555908,
+      "bb_upper": 78.53176808445156,
+      "bb_lower": 50.608231686666606,
+      "vol_ratio": 0.8066100265832373,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "鼎元"
+    },
+    "2454": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 3605.0,
+      "rsi": 47.97178130511463,
+      "ma5": 3790.0,
+      "ma20": 3820.5,
+      "bb_upper": 4209.2483288168505,
+      "bb_lower": 3431.7516711831495,
+      "vol_ratio": 0.5984236374021121,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "聯發科"
+    },
+    "2610": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 20.299999237060547,
+      "rsi": 35.33332824707031,
+      "ma5": 21.07999954223633,
+      "ma20": 21.98499994277954,
+      "bb_upper": 23.60854431722813,
+      "bb_lower": 20.361455568330953,
+      "vol_ratio": 0.7488527086383361,
+      "reason": [
+        "RSI=35.3 偏低（< 40）",
+        "股價碰觸布林下軌（超賣反彈訊號）"
+      ],
+      "name": "華航"
+    },
+    "2646": {
+      "action": "BUY",
+      "confidence": 50,
+      "price": 17.5,
+      "rsi": 31.526636159071188,
+      "ma5": 18.26832160949707,
+      "ma20": 18.873984622955323,
+      "bb_upper": 20.104307365548788,
+      "bb_lower": 17.643661880361858,
+      "vol_ratio": 2.0381901209337676,
+      "reason": [
+        "RSI=31.5 偏低（< 40）",
+        "股價碰觸布林下軌（超賣反彈訊號）",
+        "成交量放大 2.0x（買訊確認）"
+      ],
+      "name": "星宇航空"
+    },
+    "3029": {
+      "action": "SELL",
+      "confidence": 45,
+      "price": 145.0,
+      "rsi": 71.42857142857143,
+      "ma5": 147.6,
+      "ma20": 127.25,
+      "bb_upper": 157.8879537587993,
+      "bb_lower": 96.61204624120069,
+      "vol_ratio": 1.8640944513337694,
+      "reason": [
+        "RSI=71.4 超買（> 70）",
+        "成交量放大 1.9x（賣訊確認）"
+      ],
+      "name": "零壹"
+    },
+    "3051": {
+      "action": "SELL",
+      "confidence": 65,
+      "price": 23.950000762939453,
+      "rsi": 75.00000711697373,
+      "ma5": 20.670000076293945,
+      "ma20": 18.369999980926515,
+      "bb_upper": 22.508064533813368,
+      "bb_lower": 14.231935428039662,
+      "vol_ratio": 6.538142172725097,
+      "reason": [
+        "RSI=75.0 超買（> 70）",
+        "股價碰觸布林上軌（超買回落訊號）",
+        "成交量放大 6.5x（賣訊確認）"
+      ],
+      "name": "力特"
+    },
+    "3231": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 155.5,
+      "rsi": 49.68944099378882,
+      "ma5": 160.5,
+      "ma20": 160.8,
+      "bb_upper": 174.4397252634775,
+      "bb_lower": 147.16027473652252,
+      "vol_ratio": 0.8961406649906706,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "緯創"
+    },
+    "3576": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 14.350000381469727,
+      "rsi": 47.5728158036594,
+      "ma5": 15.050000190734863,
+      "ma20": 15.092500066757202,
+      "bb_upper": 17.530634496657974,
+      "bb_lower": 12.654365636856431,
+      "vol_ratio": 0.35922615113034634,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "聯合再生"
+    },
+    "3665": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 1445.0,
+      "rsi": 50.17064846416382,
+      "ma5": 1568.0,
+      "ma20": 1574.5,
+      "bb_upper": 1884.0480576582577,
+      "bb_lower": 1264.9519423417423,
+      "vol_ratio": 0.5336366658408108,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "貿聯-KY"
+    },
+    "3706": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 61.79999923706055,
+      "rsi": 59.369971136680945,
+      "ma5": 59.91999969482422,
+      "ma20": 59.558522415161136,
+      "bb_upper": 66.35119909183057,
+      "bb_lower": 52.7658457384917,
+      "vol_ratio": 0.8425456924578107,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "神達"
+    },
+    "4927": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 42.5,
+      "rsi": 52.18702945601735,
+      "ma5": 45.16999969482422,
+      "ma20": 44.98499984741211,
+      "bb_upper": 56.556384981373405,
+      "bb_lower": 33.41361471345082,
+      "vol_ratio": 0.4688952126325035,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "泰鼎-KY"
+    },
+    "6278": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 181.0,
+      "rsi": 53.47432024169184,
+      "ma5": 185.0,
+      "ma20": 184.975,
+      "bb_upper": 228.46907098130038,
+      "bb_lower": 141.4809290186996,
+      "vol_ratio": 0.704847723035693,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "台表科"
+    },
+    "6669": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 1485.0,
+      "rsi": 53.11203319502075,
+      "ma5": 1524.0,
+      "ma20": 1525.25,
+      "bb_upper": 1738.8279162642746,
+      "bb_lower": 1311.6720837357254,
+      "vol_ratio": 0.6600838515838773,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "緯穎"
+    },
+    "6770": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 50.099998474121094,
+      "rsi": 51.481477434798364,
+      "ma5": 51.70999984741211,
+      "ma20": 51.752499961853026,
+      "bb_upper": 57.90199519534887,
+      "bb_lower": 45.603004728357185,
+      "vol_ratio": 0.5254632095224951,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "力積電"
+    },
+    "6830": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 364.0,
+      "rsi": 52.96229802513465,
+      "ma5": 370.7,
+      "ma20": 368.55,
+      "bb_upper": 456.8764876526417,
+      "bb_lower": 280.22351234735834,
+      "vol_ratio": 1.09098750332853,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "汎銓"
+    },
+    "6901": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 12.949999809265137,
+      "rsi": 50.847452695738,
+      "ma5": 12.889999771118164,
+      "ma20": 12.780000019073487,
+      "bb_upper": 14.447775258603397,
+      "bb_lower": 11.112224779543578,
+      "vol_ratio": 0.7713559755367737,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "鑽石投資"
+    },
+    "6919": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 80.0999984741211,
+      "rsi": 57.44308151613022,
+      "ma5": 73.98000030517578,
+      "ma20": 68.2299997329712,
+      "bb_upper": 79.60977940084044,
+      "bb_lower": 56.85022006510196,
+      "vol_ratio": 2.1807990806255195,
+      "reason": [
+        "股價碰觸布林上軌（超買回落訊號）",
+        "成交量放大 2.2x（賣訊確認）"
+      ],
+      "name": "康霈*"
+    },
+    "6957": {
+      "action": "SELL",
+      "confidence": 65,
+      "price": 528.0,
+      "rsi": 74.85714285714286,
+      "ma5": 474.9,
+      "ma20": 420.375,
+      "bb_upper": 513.4838073170317,
+      "bb_lower": 327.2661926829683,
+      "vol_ratio": 2.860335907356528,
+      "reason": [
+        "RSI=74.9 超買（> 70）",
+        "股價碰觸布林上軌（超買回落訊號）",
+        "成交量放大 2.9x（賣訊確認）"
+      ],
+      "name": "裕慶-KY"
+    },
+    "7765": {
+      "action": "SELL",
+      "confidence": 45,
+      "price": 392.5,
+      "rsi": 70.99494097807758,
+      "ma5": 383.5,
+      "ma20": 313.725,
+      "bb_upper": 408.7587751594275,
+      "bb_lower": 218.69122484057252,
+      "vol_ratio": 1.7175632955509386,
+      "reason": [
+        "RSI=71.0 超買（> 70）",
+        "成交量放大 1.7x（賣訊確認）"
+      ],
+      "name": "中華資安"
+    },
+    "8112": {
+      "action": "SELL",
+      "confidence": 35,
+      "price": 76.30000305175781,
+      "rsi": 54.85075986526711,
+      "ma5": 77.74000091552735,
+      "ma20": 77.85999984741211,
+      "bb_upper": 83.51141933262127,
+      "bb_lower": 72.20858036220295,
+      "vol_ratio": 0.3556275365076633,
+      "reason": [
+        "MA5 下穿 MA20（死亡交叉）"
+      ],
+      "name": "至上"
+    },
+    "8422": {
+      "action": "BUY",
+      "confidence": 35,
+      "price": 22.700000762939453,
+      "rsi": 55.19125796969006,
+      "ma5": 22.260000228881836,
+      "ma20": 22.092500114440917,
+      "bb_upper": 23.865774314487524,
+      "bb_lower": 20.31922591439431,
+      "vol_ratio": 1.039224176660041,
+      "reason": [
+        "MA5 上穿 MA20（黃金交叉）"
+      ],
+      "name": "可寧衛*"
+    },
     "1708": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.6941486392197526,
+      "price": 45.25,
+      "rsi": 53.68217415308531,
+      "ma5": 47.15,
+      "ma20": 45.14499988555908,
+      "bb_upper": 49.57395936306823,
+      "bb_lower": 40.716040408049935,
+      "vol_ratio": 0.4759414732137576,
       "reason": [
         "無明確訊號"
       ],
       "name": "東鹼"
     },
-    "2497": {
+    "2891": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 6.5423291954848315,
+      "price": 60.400001525878906,
+      "rsi": 29.71246691694978,
+      "ma5": 62.47999954223633,
+      "ma20": 68.78500022888184,
+      "bb_upper": 79.80598996790722,
+      "bb_lower": 57.76401048985646,
+      "vol_ratio": 0.6003079521017195,
       "reason": [
-        "無明確訊號"
+        "RSI=29.7 超賣（< 30）"
       ],
-      "name": "怡利電"
+      "name": "中信金"
     },
-    "3051": {
+    "2889": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 8.559237903517296,
+      "price": 14.0,
+      "rsi": 30.76921948313756,
+      "ma5": 14.239999771118164,
+      "ma20": 14.90750002861023,
+      "bb_upper": 16.29893055054669,
+      "bb_lower": 13.51606950667377,
+      "vol_ratio": 0.6712455653788317,
       "reason": [
-        "無明確訊號"
+        "RSI=30.8 偏低（< 40）"
       ],
-      "name": "力特"
+      "name": "國票金"
     },
-    "0050": {
+    "4977": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.5117773590287064,
+      "price": 126.5,
+      "rsi": 31.111111111111114,
+      "ma5": 131.5,
+      "ma20": 153.025,
+      "bb_upper": 197.67860832947437,
+      "bb_lower": 108.37139167052564,
+      "vol_ratio": 0.2620566305804048,
       "reason": [
-        "無明確訊號"
+        "RSI=31.1 偏低（< 40）"
       ],
-      "name": "元大台灣50"
+      "name": "眾達-KY"
     },
-    "0052": {
+    "2881": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.8812354719839738,
+      "price": 123.0,
+      "rsi": 31.617647058823536,
+      "ma5": 128.1,
+      "ma20": 140.075,
+      "bb_upper": 161.67732687271882,
+      "bb_lower": 118.47267312728117,
+      "vol_ratio": 0.73393815860556,
       "reason": [
-        "無明確訊號"
+        "RSI=31.6 偏低（< 40）"
       ],
-      "name": "富邦科技"
+      "name": "富邦金"
     },
-    "0055": {
+    "2892": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.6890050908763661,
+      "price": 35.04999923706055,
+      "rsi": 31.914888436355838,
+      "ma5": 36.70000076293945,
+      "ma20": 38.55500030517578,
+      "bb_upper": 43.71587480229557,
+      "bb_lower": 33.39412580805599,
+      "vol_ratio": 0.6106114844164942,
       "reason": [
-        "無明確訊號"
+        "RSI=31.9 偏低（< 40）"
       ],
-      "name": "元大MSCI金融"
-    },
-    "0056": {
-      "action": "HOLD",
-      "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.6140126451647107,
-      "reason": [
-        "無明確訊號"
-      ],
-      "name": "元大高股息"
-    },
-    "1101": {
-      "action": "HOLD",
-      "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.34196679525513063,
-      "reason": [
-        "無明確訊號"
-      ],
-      "name": "台泥"
+      "name": "第一金"
     },
     "1102": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 1.0592628946354237,
+      "price": 31.799999237060547,
+      "rsi": 32.673277797417796,
+      "ma5": 32.15999984741211,
+      "ma20": 33.3125,
+      "bb_upper": 35.94606453636542,
+      "bb_lower": 30.67893546363458,
+      "vol_ratio": 0.7305224569153109,
       "reason": [
-        "無明確訊號"
+        "RSI=32.7 偏低（< 40）"
       ],
       "name": "亞泥"
     },
-    "1216": {
+    "2886": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.46529856937355846,
+      "price": 45.5,
+      "rsi": 33.191486115151264,
+      "ma5": 46.57000045776367,
+      "ma20": 50.32000026702881,
+      "bb_upper": 57.073120661897576,
+      "bb_lower": 43.566879872160044,
+      "vol_ratio": 0.3825865668451467,
       "reason": [
-        "無明確訊號"
+        "RSI=33.2 偏低（< 40）"
       ],
-      "name": "統一"
+      "name": "兆豐金"
     },
-    "1229": {
+    "9910": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 1.140701927706922,
+      "price": 54.79999923706055,
+      "rsi": 34.0,
+      "ma5": 55.439999389648435,
+      "ma20": 58.55,
+      "bb_upper": 67.8638277164445,
+      "bb_lower": 49.23617228355549,
+      "vol_ratio": 0.733272437063401,
       "reason": [
-        "無明確訊號"
+        "RSI=34.0 偏低（< 40）"
       ],
-      "name": "聯華"
+      "name": "豐泰"
     },
-    "1301": {
+    "2887": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.5506537968916517,
+      "price": 31.75,
+      "rsi": 35.53112626681542,
+      "ma5": 32.579999923706055,
+      "ma20": 35.2149998664856,
+      "bb_upper": 40.514463180201105,
+      "bb_lower": 29.91553655277009,
+      "vol_ratio": 0.5058062571667772,
       "reason": [
-        "無明確訊號"
+        "RSI=35.5 偏低（< 40）"
       ],
-      "name": "台塑"
+      "name": "台新新光金"
     },
-    "1303": {
+    "6456": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.6800614301541218,
+      "price": 61.900001525878906,
+      "rsi": 36.174638301598115,
+      "ma5": 65.48000030517578,
+      "ma20": 72.46000003814697,
+      "bb_upper": 98.71096668456815,
+      "bb_lower": 46.2090333917258,
+      "vol_ratio": 0.3540690028325959,
       "reason": [
-        "無明確訊號"
+        "RSI=36.2 偏低（< 40）"
       ],
-      "name": "南亞"
+      "name": "GIS-KY"
     },
-    "1312": {
+    "2834": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.2701683757986185,
+      "price": 16.100000381469727,
+      "rsi": 36.20689881967912,
+      "ma5": 16.3,
+      "ma20": 16.65000009536743,
+      "bb_upper": 17.643134267722523,
+      "bb_lower": 15.656865923012342,
+      "vol_ratio": 0.4574798542216934,
       "reason": [
-        "無明確訊號"
+        "RSI=36.2 偏低（< 40）"
       ],
-      "name": "國喬"
+      "name": "臺企銀"
     },
-    "1314": {
+    "6757": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.5830089600739667,
+      "price": 49.70000076293945,
+      "rsi": 36.31285380522494,
+      "ma5": 51.01999969482422,
+      "ma20": 53.41499977111816,
+      "bb_upper": 59.47027967555218,
+      "bb_lower": 47.359719866684145,
+      "vol_ratio": 1.1248449954140876,
       "reason": [
-        "無明確訊號"
+        "RSI=36.3 偏低（< 40）"
       ],
-      "name": "中石化"
+      "name": "台灣虎航"
     },
-    "1319": {
+    "2880": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.8372150256412076,
+      "price": 42.20000076293945,
+      "rsi": 36.51115957677129,
+      "ma5": 41.74000015258789,
+      "ma20": 45.367500114440915,
+      "bb_upper": 52.81918855562373,
+      "bb_lower": 37.9158116732581,
+      "vol_ratio": 0.8739100893903514,
       "reason": [
-        "無明確訊號"
+        "RSI=36.5 偏低（< 40）"
       ],
-      "name": "東陽"
+      "name": "華南金"
     },
-    "1326": {
+    "1101": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.42763155804683595,
+      "price": 24.200000762939453,
+      "rsi": 36.93694096186092,
+      "ma5": 24.530000305175783,
+      "ma20": 25.314999961853026,
+      "bb_upper": 27.247846102545353,
+      "bb_lower": 23.3821538211607,
+      "vol_ratio": 0.47677431592758257,
       "reason": [
-        "無明確訊號"
+        "RSI=36.9 偏低（< 40）"
       ],
-      "name": "台化"
+      "name": "台泥"
     },
-    "1402": {
+    "2883": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.6575792009155572,
+      "price": 28.799999237060547,
+      "rsi": 37.751002047220425,
+      "ma5": 29.409999465942384,
+      "ma20": 31.39749984741211,
+      "bb_upper": 35.88613740516396,
+      "bb_lower": 26.908862289660263,
+      "vol_ratio": 0.8258222029328025,
       "reason": [
-        "無明確訊號"
+        "RSI=37.8 偏低（< 40）"
       ],
-      "name": "遠東新"
+      "name": "凱基金"
     },
-    "1409": {
+    "2801": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.4510096562139108,
+      "price": 25.149999618530273,
+      "rsi": 38.25503475982515,
+      "ma5": 25.470000076293946,
+      "ma20": 26.354999828338624,
+      "bb_upper": 28.887919682779664,
+      "bb_lower": 23.822079973897583,
+      "vol_ratio": 0.5842265472335824,
       "reason": [
-        "無明確訊號"
+        "RSI=38.3 偏低（< 40）"
       ],
-      "name": "新纖"
+      "name": "彰銀"
     },
-    "1416": {
+    "2838": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 1.7038694332619992,
+      "price": 18.299999237060547,
+      "rsi": 38.70966418766015,
+      "ma5": 18.61999969482422,
+      "ma20": 19.037499809265135,
+      "bb_upper": 20.030037359134653,
+      "bb_lower": 18.044962259395618,
+      "vol_ratio": 0.6253258865070155,
       "reason": [
-        "無明確訊號"
+        "RSI=38.7 偏低（< 40）"
       ],
-      "name": "廣豐"
+      "name": "聯邦銀"
     },
-    "1476": {
+    "1434": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 1.49429649834997,
+      "price": 15.649999618530273,
+      "rsi": 38.74999940395327,
+      "ma5": 15.789999771118165,
+      "ma20": 16.309999847412108,
+      "bb_upper": 17.51813040080613,
+      "bb_lower": 15.101869294018089,
+      "vol_ratio": 0.6310811694217567,
       "reason": [
-        "無明確訊號"
+        "RSI=38.7 偏低（< 40）"
       ],
-      "name": "儒鴻"
+      "name": "福懋"
     },
-    "1477": {
+    "2882": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 1.4117539901674376,
+      "price": 93.5999984741211,
+      "rsi": 38.92617392389279,
+      "ma5": 95.98000030517578,
+      "ma20": 102.7400001525879,
+      "bb_upper": 115.46401769440239,
+      "bb_lower": 90.0159826107734,
+      "vol_ratio": 0.5722661886580984,
       "reason": [
-        "無明確訊號"
+        "RSI=38.9 偏低（< 40）"
       ],
-      "name": "聚陽"
+      "name": "國泰金"
     },
-    "1504": {
+    "5880": {
       "action": "HOLD",
       "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.7669661596265532,
+      "price": 26.049999237060547,
+      "rsi": 39.53487890699736,
+      "ma5": 26.16999969482422,
+      "ma20": 26.874999809265137,
+      "bb_upper": 28.615387171755444,
+      "bb_lower": 25.13461244677483,
+      "vol_ratio": 0.8982394903083064,
       "reason": [
-        "無明確訊號"
+        "RSI=39.5 偏低（< 40）"
       ],
-      "name": "東元"
+      "name": "合庫金"
     }
   },
   "portfolio": {
-    "cash": 31204.013542175293,
+    "cash": 29111.014686584473,
     "positions": {
       "1708": {
         "shares": 1000,
@@ -432,10 +866,10 @@
         "avg_cost": 36.04999923706055,
         "name": "怡利電"
       },
-      "3051": {
-        "shares": 1000,
-        "avg_cost": 20.399999618530273,
-        "name": "力特"
+      "2405": {
+        "shares": 2000,
+        "avg_cost": 12.949999809265137,
+        "name": "輔信"
       }
     },
     "daily_log": [
@@ -10468,35 +10902,69 @@
             "unrealized_pct": NaN
           }
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "cash": 29111.0,
+        "market_value": 146850.0,
+        "total_assets": 175961.0,
+        "total_pnl": -24039.0,
+        "total_pnl_pct": -12.02,
+        "positions_detail": [
+          {
+            "stock_id": "1708",
+            "name": "東鹼",
+            "shares": 1000,
+            "avg_cost": 46.79999923706055,
+            "market_price": 45.25,
+            "market_value": 45250.0,
+            "unrealized": -1550.0,
+            "unrealized_pct": -3.31
+          },
+          {
+            "stock_id": "2023",
+            "name": "燁輝",
+            "shares": 2000,
+            "avg_cost": 13.199999809265137,
+            "market_price": 13.699999809265137,
+            "market_value": 27400.0,
+            "unrealized": 1000.0,
+            "unrealized_pct": 3.79
+          },
+          {
+            "stock_id": "6994",
+            "name": "富威電力",
+            "shares": 1000,
+            "avg_cost": 15.75,
+            "market_price": 14.800000190734863,
+            "market_value": 14800.0,
+            "unrealized": -950.0,
+            "unrealized_pct": -6.03
+          },
+          {
+            "stock_id": "2497",
+            "name": "怡利電",
+            "shares": 1000,
+            "avg_cost": 36.04999923706055,
+            "market_price": 33.5,
+            "market_value": 33500.0,
+            "unrealized": -2550.0,
+            "unrealized_pct": -7.07
+          },
+          {
+            "stock_id": "2405",
+            "name": "輔信",
+            "shares": 2000,
+            "avg_cost": 12.949999809265137,
+            "market_price": 12.949999809265137,
+            "market_value": 25900.0,
+            "unrealized": 0.0,
+            "unrealized_pct": 0.0
+          }
+        ]
       }
     ],
     "trade_log": [
-      {
-        "datetime": "2026-07-29 11:21:20",
-        "action": "BUY",
-        "stock_id": "0050",
-        "name": "元大台灣50",
-        "price": 93.69999694824219,
-        "shares": 1000,
-        "amount": 93699.99694824219,
-        "fee": 134,
-        "total": 93833.99694824219,
-        "trigger": "技術訊號：RSI=28.3 超賣（< 30）、股價碰觸布林下軌（超賣反彈訊號）、成交量放大 3.5x（買訊確認）",
-        "confidence": 65
-      },
-      {
-        "datetime": "2026-07-29 11:21:20",
-        "action": "BUY",
-        "stock_id": "1605",
-        "name": "華新",
-        "price": 29.350000381469727,
-        "shares": 1000,
-        "amount": 29350.000381469727,
-        "fee": 42,
-        "total": 29392.000381469727,
-        "trigger": "技術訊號：RSI=29.4 超賣（< 30）、股價碰觸布林下軌（超賣反彈訊號）、成交量放大 2.1x（買訊確認）",
-        "confidence": 65
-      },
       {
         "datetime": "2026-08-04 11:21:38",
         "action": "SELL",
@@ -11191,6 +11659,35 @@
         "fee": 29,
         "total": 20428.999618530273,
         "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、成交量放大 9.8x（買訊確認）",
+        "confidence": 50
+      },
+      {
+        "datetime": "2026-12-09 23:51:18",
+        "action": "SELL",
+        "stock_id": "3051",
+        "name": "力特",
+        "price": 23.950000762939453,
+        "shares": 1000,
+        "amount": 23950.000762939453,
+        "fee": 34,
+        "tax": 72,
+        "net": 23844.000762939453,
+        "avg_cost": 20.399999618530273,
+        "pnl": 3444.0,
+        "pnl_pct": 16.88,
+        "trigger": "停利觸發（漲幅 17.4%）"
+      },
+      {
+        "datetime": "2026-12-09 23:51:18",
+        "action": "BUY",
+        "stock_id": "2405",
+        "name": "輔信",
+        "price": 12.949999809265137,
+        "shares": 2000,
+        "amount": 25899.999618530273,
+        "fee": 37,
+        "total": 25936.999618530273,
+        "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、成交量放大 1.7x（買訊確認）",
         "confidence": 50
       }
     ]
