@@ -1,5 +1,5 @@
 {
-  "cash": 29111.014686584473,
+  "cash": 51444.01438140869,
   "initial": 200000,
   "positions": {
     "1708": {
@@ -12,20 +12,15 @@
       "avg_cost": 13.199999809265137,
       "name": "燁輝"
     },
-    "6994": {
-      "shares": 1000,
-      "avg_cost": 15.75,
-      "name": "富威電力"
-    },
-    "2497": {
-      "shares": 1000,
-      "avg_cost": 36.04999923706055,
-      "name": "怡利電"
-    },
     "2405": {
       "shares": 2000,
       "avg_cost": 12.949999809265137,
       "name": "輔信"
+    },
+    "0053": {
+      "shares": 1000,
+      "avg_cost": 23.3799991607666,
+      "name": "元大科技市值"
     }
   },
   "trade_log": [
@@ -1688,6 +1683,51 @@
       "total": 25936.999618530273,
       "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、成交量放大 1.7x（買訊確認）",
       "confidence": 50
+    },
+    {
+      "datetime": "2026-12-11 02:14:45",
+      "action": "SELL",
+      "stock_id": "6994",
+      "name": "富威電力",
+      "price": 13.649999618530273,
+      "shares": 1000,
+      "amount": 13649.999618530273,
+      "fee": 20,
+      "tax": 41,
+      "net": 13588.999618530273,
+      "avg_cost": 15.75,
+      "pnl": -2161.0,
+      "pnl_pct": -13.72,
+      "trigger": "停損觸發（跌幅 -13.3%）"
+    },
+    {
+      "datetime": "2026-12-11 02:14:45",
+      "action": "SELL",
+      "stock_id": "2497",
+      "name": "怡利電",
+      "price": 32.29999923706055,
+      "shares": 1000,
+      "amount": 32299.999237060547,
+      "fee": 46,
+      "tax": 97,
+      "net": 32156.999237060547,
+      "avg_cost": 36.04999923706055,
+      "pnl": -3893.0,
+      "pnl_pct": -10.8,
+      "trigger": "停損觸發（跌幅 -10.4%）"
+    },
+    {
+      "datetime": "2026-12-11 02:14:45",
+      "action": "BUY",
+      "stock_id": "0053",
+      "name": "元大科技市值",
+      "price": 23.3799991607666,
+      "shares": 1000,
+      "amount": 23379.9991607666,
+      "fee": 33,
+      "total": 23412.9991607666,
+      "trigger": "技術訊號：RSI=17.8 超賣（< 30）、股價碰觸布林下軌（超賣反彈訊號）、成交量放大 2.1x（買訊確認）",
+      "confidence": 65
     }
   ],
   "daily_log": [
@@ -11776,6 +11816,56 @@
           "avg_cost": 12.949999809265137,
           "market_price": 12.949999809265137,
           "market_value": 25900.0,
+          "unrealized": 0.0,
+          "unrealized_pct": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "cash": 51444.0,
+      "market_value": 119430.0,
+      "total_assets": 170874.0,
+      "total_pnl": -29126.0,
+      "total_pnl_pct": -14.56,
+      "positions_detail": [
+        {
+          "stock_id": "1708",
+          "name": "東鹼",
+          "shares": 1000,
+          "avg_cost": 46.79999923706055,
+          "market_price": 43.849998474121094,
+          "market_value": 43850.0,
+          "unrealized": -2950.0,
+          "unrealized_pct": -6.3
+        },
+        {
+          "stock_id": "2023",
+          "name": "燁輝",
+          "shares": 2000,
+          "avg_cost": 13.199999809265137,
+          "market_price": 13.699999809265137,
+          "market_value": 27400.0,
+          "unrealized": 1000.0,
+          "unrealized_pct": 3.79
+        },
+        {
+          "stock_id": "2405",
+          "name": "輔信",
+          "shares": 2000,
+          "avg_cost": 12.949999809265137,
+          "market_price": 12.399999618530273,
+          "market_value": 24800.0,
+          "unrealized": -1100.0,
+          "unrealized_pct": -4.25
+        },
+        {
+          "stock_id": "0053",
+          "name": "元大科技市值",
+          "shares": 1000,
+          "avg_cost": 23.3799991607666,
+          "market_price": 23.3799991607666,
+          "market_value": 23380.0,
           "unrealized": 0.0,
           "unrealized_pct": 0.0
         }
