@@ -1,5 +1,5 @@
 {
-  "cash": 51444.01438140869,
+  "cash": 26308.013999938965,
   "initial": 200000,
   "positions": {
     "1708": {
@@ -21,6 +21,11 @@
       "shares": 1000,
       "avg_cost": 23.3799991607666,
       "name": "元大科技市值"
+    },
+    "9907": {
+      "shares": 2000,
+      "avg_cost": 12.550000190734863,
+      "name": "統一實"
     }
   },
   "trade_log": [
@@ -1728,6 +1733,19 @@
       "total": 23412.9991607666,
       "trigger": "技術訊號：RSI=17.8 超賣（< 30）、股價碰觸布林下軌（超賣反彈訊號）、成交量放大 2.1x（買訊確認）",
       "confidence": 65
+    },
+    {
+      "datetime": "2026-12-12 02:04:53",
+      "action": "BUY",
+      "stock_id": "9907",
+      "name": "統一實",
+      "price": 12.550000190734863,
+      "shares": 2000,
+      "amount": 25100.000381469727,
+      "fee": 36,
+      "total": 25136.000381469727,
+      "trigger": "技術訊號：RSI=34.9 偏低（< 40）、股價碰觸布林下軌（超賣反彈訊號）、成交量放大 1.5x（買訊確認）",
+      "confidence": 50
     }
   ],
   "daily_log": [
@@ -11866,6 +11884,66 @@
           "avg_cost": 23.3799991607666,
           "market_price": 23.3799991607666,
           "market_value": 23380.0,
+          "unrealized": 0.0,
+          "unrealized_pct": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "cash": 26308.0,
+      "market_value": NaN,
+      "total_assets": NaN,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN,
+      "positions_detail": [
+        {
+          "stock_id": "1708",
+          "name": "東鹼",
+          "shares": 1000,
+          "avg_cost": 46.79999923706055,
+          "market_price": 43.29999923706055,
+          "market_value": 43300.0,
+          "unrealized": -3500.0,
+          "unrealized_pct": -7.48
+        },
+        {
+          "stock_id": "2023",
+          "name": "燁輝",
+          "shares": 2000,
+          "avg_cost": 13.199999809265137,
+          "market_price": 13.850000381469727,
+          "market_value": 27700.0,
+          "unrealized": 1300.0,
+          "unrealized_pct": 4.92
+        },
+        {
+          "stock_id": "2405",
+          "name": "輔信",
+          "shares": 2000,
+          "avg_cost": 12.949999809265137,
+          "market_price": 12.399999618530273,
+          "market_value": 24800.0,
+          "unrealized": -1100.0,
+          "unrealized_pct": -4.25
+        },
+        {
+          "stock_id": "0053",
+          "name": "元大科技市值",
+          "shares": 1000,
+          "avg_cost": 23.3799991607666,
+          "market_price": NaN,
+          "market_value": NaN,
+          "unrealized": NaN,
+          "unrealized_pct": NaN
+        },
+        {
+          "stock_id": "9907",
+          "name": "統一實",
+          "shares": 2000,
+          "avg_cost": 12.550000190734863,
+          "market_price": 12.550000190734863,
+          "market_value": 25100.0,
           "unrealized": 0.0,
           "unrealized_pct": 0.0
         }
