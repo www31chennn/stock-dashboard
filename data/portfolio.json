@@ -1,12 +1,7 @@
 {
-  "cash": 26308.013999938965,
+  "cash": 40836.01209259033,
   "initial": 200000,
   "positions": {
-    "1708": {
-      "shares": 1000,
-      "avg_cost": 46.79999923706055,
-      "name": "東鹼"
-    },
     "2023": {
       "shares": 2000,
       "avg_cost": 13.199999809265137,
@@ -26,6 +21,11 @@
       "shares": 2000,
       "avg_cost": 12.550000190734863,
       "name": "統一實"
+    },
+    "2329": {
+      "shares": 1000,
+      "avg_cost": 26.850000381469727,
+      "name": "華泰"
     }
   },
   "trade_log": [
@@ -1745,6 +1745,35 @@
       "fee": 36,
       "total": 25136.000381469727,
       "trigger": "技術訊號：RSI=34.9 偏低（< 40）、股價碰觸布林下軌（超賣反彈訊號）、成交量放大 1.5x（買訊確認）",
+      "confidence": 50
+    },
+    {
+      "datetime": "2026-12-15 06:00:46",
+      "action": "SELL",
+      "stock_id": "1708",
+      "name": "東鹼",
+      "price": 41.599998474121094,
+      "shares": 1000,
+      "amount": 41599.998474121094,
+      "fee": 59,
+      "tax": 125,
+      "net": 41415.998474121094,
+      "avg_cost": 46.79999923706055,
+      "pnl": -5384.0,
+      "pnl_pct": -11.5,
+      "trigger": "停損觸發（跌幅 -11.1%）"
+    },
+    {
+      "datetime": "2026-12-15 06:00:46",
+      "action": "BUY",
+      "stock_id": "2329",
+      "name": "華泰",
+      "price": 26.850000381469727,
+      "shares": 1000,
+      "amount": 26850.000381469727,
+      "fee": 38,
+      "total": 26888.000381469727,
+      "trigger": "技術訊號：RSI=38.4 偏低（< 40）、股價碰觸布林下軌（超賣反彈訊號）、成交量放大 1.9x（買訊確認）",
       "confidence": 50
     }
   ],
@@ -11944,6 +11973,66 @@
           "avg_cost": 12.550000190734863,
           "market_price": 12.550000190734863,
           "market_value": 25100.0,
+          "unrealized": 0.0,
+          "unrealized_pct": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "cash": 40836.0,
+      "market_value": 128390.0,
+      "total_assets": 169226.0,
+      "total_pnl": -30774.0,
+      "total_pnl_pct": -15.39,
+      "positions_detail": [
+        {
+          "stock_id": "2023",
+          "name": "燁輝",
+          "shares": 2000,
+          "avg_cost": 13.199999809265137,
+          "market_price": 13.699999809265137,
+          "market_value": 27400.0,
+          "unrealized": 1000.0,
+          "unrealized_pct": 3.79
+        },
+        {
+          "stock_id": "2405",
+          "name": "輔信",
+          "shares": 2000,
+          "avg_cost": 12.949999809265137,
+          "market_price": 13.100000381469727,
+          "market_value": 26200.0,
+          "unrealized": 300.0,
+          "unrealized_pct": 1.16
+        },
+        {
+          "stock_id": "0053",
+          "name": "元大科技市值",
+          "shares": 1000,
+          "avg_cost": 23.3799991607666,
+          "market_price": 23.040000915527344,
+          "market_value": 23040.0,
+          "unrealized": -340.0,
+          "unrealized_pct": -1.45
+        },
+        {
+          "stock_id": "9907",
+          "name": "統一實",
+          "shares": 2000,
+          "avg_cost": 12.550000190734863,
+          "market_price": 12.449999809265137,
+          "market_value": 24900.0,
+          "unrealized": -200.0,
+          "unrealized_pct": -0.8
+        },
+        {
+          "stock_id": "2329",
+          "name": "華泰",
+          "shares": 1000,
+          "avg_cost": 26.850000381469727,
+          "market_price": 26.850000381469727,
+          "market_value": 26850.0,
           "unrealized": 0.0,
           "unrealized_pct": 0.0
         }
