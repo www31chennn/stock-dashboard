@@ -12157,6 +12157,66 @@
           "unrealized_pct": 7.45
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "cash": 40836.0,
+      "market_value": 131980.0,
+      "total_assets": 172816.0,
+      "total_pnl": -27184.0,
+      "total_pnl_pct": -13.59,
+      "positions_detail": [
+        {
+          "stock_id": "2023",
+          "name": "燁輝",
+          "shares": 2000,
+          "avg_cost": 13.199999809265137,
+          "market_price": 13.75,
+          "market_value": 27500.0,
+          "unrealized": 1100.0,
+          "unrealized_pct": 4.17
+        },
+        {
+          "stock_id": "2405",
+          "name": "輔信",
+          "shares": 2000,
+          "avg_cost": 12.949999809265137,
+          "market_price": 13.449999809265137,
+          "market_value": 26900.0,
+          "unrealized": 1000.0,
+          "unrealized_pct": 3.86
+        },
+        {
+          "stock_id": "0053",
+          "name": "元大科技市值",
+          "shares": 1000,
+          "avg_cost": 23.3799991607666,
+          "market_price": 24.68000030517578,
+          "market_value": 24680.0,
+          "unrealized": 1300.0,
+          "unrealized_pct": 5.56
+        },
+        {
+          "stock_id": "9907",
+          "name": "統一實",
+          "shares": 2000,
+          "avg_cost": 12.550000190734863,
+          "market_price": 12.550000190734863,
+          "market_value": 25100.0,
+          "unrealized": 0.0,
+          "unrealized_pct": 0.0
+        },
+        {
+          "stock_id": "2329",
+          "name": "華泰",
+          "shares": 1000,
+          "avg_cost": 26.850000381469727,
+          "market_price": 27.799999237060547,
+          "market_value": 27800.0,
+          "unrealized": 950.0,
+          "unrealized_pct": 3.54
+        }
+      ]
     }
   ]
 }
