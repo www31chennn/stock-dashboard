@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 16:52:42",
+  "generated_at": "2026-12-30 18:12:09",
   "summary": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "cash": 40836.0,
     "market_value": NaN,
     "total_assets": NaN,
@@ -61,23 +61,8 @@
     ]
   },
   "trades_today": [],
-  "screened_total": 326,
+  "screened_total": 307,
   "all_signals": {
-    "2023": {
-      "action": "HOLD",
-      "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 1.9928956170410903,
-      "reason": [
-        "無明確訊號"
-      ],
-      "name": "燁輝"
-    },
     "2405": {
       "action": "HOLD",
       "confidence": 0,
@@ -87,7 +72,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 1.3083504685268115,
+      "vol_ratio": 1.309133302220507,
       "reason": [
         "無明確訊號"
       ],
@@ -102,26 +87,11 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.5259515788337008,
+      "vol_ratio": 2.1426094869168075,
       "reason": [
         "無明確訊號"
       ],
       "name": "元大科技市值"
-    },
-    "2329": {
-      "action": "HOLD",
-      "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.5420939126679761,
-      "reason": [
-        "無明確訊號"
-      ],
-      "name": "華泰"
     },
     "0050": {
       "action": "HOLD",
@@ -132,7 +102,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.587367917926724,
+      "vol_ratio": 0.5721085609097137,
       "reason": [
         "無明確訊號"
       ],
@@ -147,7 +117,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.5926301815902527,
+      "vol_ratio": 0.30198747067277604,
       "reason": [
         "無明確訊號"
       ],
@@ -162,7 +132,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.5569184604396968,
+      "vol_ratio": 0.40837808819064897,
       "reason": [
         "無明確訊號"
       ],
@@ -177,7 +147,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.5279845311817132,
+      "vol_ratio": 0.39817257812120205,
       "reason": [
         "無明確訊號"
       ],
@@ -192,7 +162,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 1.0607404288482172,
+      "vol_ratio": 0.5654554369431889,
       "reason": [
         "無明確訊號"
       ],
@@ -207,7 +177,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.6587561992309829,
+      "vol_ratio": 0.7814363439853943,
       "reason": [
         "無明確訊號"
       ],
@@ -222,7 +192,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.764314274075306,
+      "vol_ratio": 0.6294206345798655,
       "reason": [
         "無明確訊號"
       ],
@@ -237,7 +207,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.48738894110448516,
+      "vol_ratio": 0.30293803557623405,
       "reason": [
         "無明確訊號"
       ],
@@ -252,26 +222,11 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.8042567620403694,
+      "vol_ratio": 0.5919788313541705,
       "reason": [
         "無明確訊號"
       ],
       "name": "南亞"
-    },
-    "1304": {
-      "action": "HOLD",
-      "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.9768154144710822,
-      "reason": [
-        "無明確訊號"
-      ],
-      "name": "台聚"
     },
     "1312": {
       "action": "HOLD",
@@ -282,7 +237,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.37824975015929824,
+      "vol_ratio": 0.5048942829940886,
       "reason": [
         "無明確訊號"
       ],
@@ -297,26 +252,11 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.8287734376338521,
+      "vol_ratio": 1.3519836331169084,
       "reason": [
         "無明確訊號"
       ],
       "name": "中石化"
-    },
-    "1319": {
-      "action": "HOLD",
-      "confidence": 0,
-      "price": NaN,
-      "rsi": null,
-      "ma5": null,
-      "ma20": null,
-      "bb_upper": null,
-      "bb_lower": null,
-      "vol_ratio": 0.6380130945943665,
-      "reason": [
-        "無明確訊號"
-      ],
-      "name": "東陽"
     },
     "1326": {
       "action": "HOLD",
@@ -327,7 +267,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 1.5207733094331872,
+      "vol_ratio": 0.9017851421832849,
       "reason": [
         "無明確訊號"
       ],
@@ -342,7 +282,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 1.3523805927908275,
+      "vol_ratio": 0.6290747397236424,
       "reason": [
         "無明確訊號"
       ],
@@ -357,7 +297,7 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.3562926857253328,
+      "vol_ratio": 1.2691371746813565,
       "reason": [
         "無明確訊號"
       ],
@@ -372,13 +312,13 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.16712826448965454,
+      "vol_ratio": 0.8044318639235485,
       "reason": [
         "無明確訊號"
       ],
       "name": "廣豐"
     },
-    "1477": {
+    "1452": {
       "action": "HOLD",
       "confidence": 0,
       "price": NaN,
@@ -387,13 +327,13 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 0.5092686937914996,
+      "vol_ratio": 13.131152639066622,
       "reason": [
         "無明確訊號"
       ],
-      "name": "聚陽"
+      "name": "宏益"
     },
-    "1503": {
+    "1504": {
       "action": "HOLD",
       "confidence": 0,
       "price": NaN,
@@ -402,11 +342,41 @@
       "ma20": null,
       "bb_upper": null,
       "bb_lower": null,
-      "vol_ratio": 2.6113143679178865,
+      "vol_ratio": 0.6395060486237012,
       "reason": [
         "無明確訊號"
       ],
-      "name": "士電"
+      "name": "東元"
+    },
+    "1513": {
+      "action": "HOLD",
+      "confidence": 0,
+      "price": NaN,
+      "rsi": null,
+      "ma5": null,
+      "ma20": null,
+      "bb_upper": null,
+      "bb_lower": null,
+      "vol_ratio": 1.256860600662625,
+      "reason": [
+        "無明確訊號"
+      ],
+      "name": "中興電"
+    },
+    "1519": {
+      "action": "HOLD",
+      "confidence": 0,
+      "price": NaN,
+      "rsi": null,
+      "ma5": null,
+      "ma20": null,
+      "bb_upper": null,
+      "bb_lower": null,
+      "vol_ratio": 1.6954930397958212,
+      "reason": [
+        "無明確訊號"
+      ],
+      "name": "華城"
     }
   },
   "portfolio": {
@@ -11241,6 +11211,66 @@
       },
       {
         "date": "2026-12-29",
+        "cash": 40836.0,
+        "market_value": NaN,
+        "total_assets": NaN,
+        "total_pnl": NaN,
+        "total_pnl_pct": NaN,
+        "positions_detail": [
+          {
+            "stock_id": "2023",
+            "name": "燁輝",
+            "shares": 2000,
+            "avg_cost": 13.199999809265137,
+            "market_price": NaN,
+            "market_value": NaN,
+            "unrealized": NaN,
+            "unrealized_pct": NaN
+          },
+          {
+            "stock_id": "2405",
+            "name": "輔信",
+            "shares": 2000,
+            "avg_cost": 12.949999809265137,
+            "market_price": NaN,
+            "market_value": NaN,
+            "unrealized": NaN,
+            "unrealized_pct": NaN
+          },
+          {
+            "stock_id": "0053",
+            "name": "元大科技市值",
+            "shares": 1000,
+            "avg_cost": 23.3799991607666,
+            "market_price": NaN,
+            "market_value": NaN,
+            "unrealized": NaN,
+            "unrealized_pct": NaN
+          },
+          {
+            "stock_id": "9907",
+            "name": "統一實",
+            "shares": 2000,
+            "avg_cost": 12.550000190734863,
+            "market_price": NaN,
+            "market_value": NaN,
+            "unrealized": NaN,
+            "unrealized_pct": NaN
+          },
+          {
+            "stock_id": "2329",
+            "name": "華泰",
+            "shares": 1000,
+            "avg_cost": 26.850000381469727,
+            "market_price": NaN,
+            "market_value": NaN,
+            "unrealized": NaN,
+            "unrealized_pct": NaN
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
         "cash": 40836.0,
         "market_value": NaN,
         "total_assets": NaN,
