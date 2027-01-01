@@ -1,17 +1,7 @@
 {
-  "cash": 40836.01209259033,
+  "cash": 43985.0101852417,
   "initial": 200000,
   "positions": {
-    "2023": {
-      "shares": 2000,
-      "avg_cost": 13.199999809265137,
-      "name": "燁輝"
-    },
-    "2405": {
-      "shares": 2000,
-      "avg_cost": 12.949999809265137,
-      "name": "輔信"
-    },
     "0053": {
       "shares": 1000,
       "avg_cost": 23.3799991607666,
@@ -26,6 +16,16 @@
       "shares": 1000,
       "avg_cost": 26.850000381469727,
       "name": "華泰"
+    },
+    "2009": {
+      "shares": 1000,
+      "avg_cost": 31.450000762939453,
+      "name": "第一銅"
+    },
+    "2406": {
+      "shares": 1000,
+      "avg_cost": 25.850000381469727,
+      "name": "國碩"
     }
   },
   "trade_log": [
@@ -1774,6 +1774,64 @@
       "fee": 38,
       "total": 26888.000381469727,
       "trigger": "技術訊號：RSI=38.4 偏低（< 40）、股價碰觸布林下軌（超賣反彈訊號）、成交量放大 1.9x（買訊確認）",
+      "confidence": 50
+    },
+    {
+      "datetime": "2027-01-01 17:05:45",
+      "action": "SELL",
+      "stock_id": "2023",
+      "name": "燁輝",
+      "price": 14.75,
+      "shares": 2000,
+      "amount": 29500.0,
+      "fee": 42,
+      "tax": 88,
+      "net": 29370.0,
+      "avg_cost": 13.199999809265137,
+      "pnl": 2970.0,
+      "pnl_pct": 11.25,
+      "trigger": "技術訊號：RSI=82.1 超買（> 70）、股價碰觸布林上軌（超買回落訊號）"
+    },
+    {
+      "datetime": "2027-01-01 17:05:45",
+      "action": "SELL",
+      "stock_id": "2405",
+      "name": "輔信",
+      "price": 15.649999618530273,
+      "shares": 2000,
+      "amount": 31299.999237060547,
+      "fee": 45,
+      "tax": 94,
+      "net": 31160.999237060547,
+      "avg_cost": 12.949999809265137,
+      "pnl": 5261.0,
+      "pnl_pct": 20.31,
+      "trigger": "停利觸發（漲幅 20.8%）"
+    },
+    {
+      "datetime": "2027-01-01 17:05:45",
+      "action": "BUY",
+      "stock_id": "2009",
+      "name": "第一銅",
+      "price": 31.450000762939453,
+      "shares": 1000,
+      "amount": 31450.000762939453,
+      "fee": 45,
+      "total": 31495.000762939453,
+      "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、RSI=63.3 偏高（> 60）、股價碰觸布林上軌（超買回落訊號）、成交量放大 4.2x（買訊確認）",
+      "confidence": 50
+    },
+    {
+      "datetime": "2027-01-01 17:05:45",
+      "action": "BUY",
+      "stock_id": "2406",
+      "name": "國碩",
+      "price": 25.850000381469727,
+      "shares": 1000,
+      "amount": 25850.000381469727,
+      "fee": 37,
+      "total": 25887.000381469727,
+      "trigger": "技術訊號：MA5 上穿 MA20（黃金交叉）、成交量放大 2.7x（買訊確認）",
       "confidence": 50
     }
   ],
@@ -12755,6 +12813,66 @@
           "market_value": NaN,
           "unrealized": NaN,
           "unrealized_pct": NaN
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "cash": 43985.0,
+      "market_value": 135010.0,
+      "total_assets": 178995.0,
+      "total_pnl": -21005.0,
+      "total_pnl_pct": -10.5,
+      "positions_detail": [
+        {
+          "stock_id": "0053",
+          "name": "元大科技市值",
+          "shares": 1000,
+          "avg_cost": 23.3799991607666,
+          "market_price": 24.959999084472656,
+          "market_value": 24960.0,
+          "unrealized": 1580.0,
+          "unrealized_pct": 6.76
+        },
+        {
+          "stock_id": "9907",
+          "name": "統一實",
+          "shares": 2000,
+          "avg_cost": 12.550000190734863,
+          "market_price": 12.75,
+          "market_value": 25500.0,
+          "unrealized": 400.0,
+          "unrealized_pct": 1.59
+        },
+        {
+          "stock_id": "2329",
+          "name": "華泰",
+          "shares": 1000,
+          "avg_cost": 26.850000381469727,
+          "market_price": 27.25,
+          "market_value": 27250.0,
+          "unrealized": 400.0,
+          "unrealized_pct": 1.49
+        },
+        {
+          "stock_id": "2009",
+          "name": "第一銅",
+          "shares": 1000,
+          "avg_cost": 31.450000762939453,
+          "market_price": 31.450000762939453,
+          "market_value": 31450.0,
+          "unrealized": 0.0,
+          "unrealized_pct": 0.0
+        },
+        {
+          "stock_id": "2406",
+          "name": "國碩",
+          "shares": 1000,
+          "avg_cost": 25.850000381469727,
+          "market_price": 25.850000381469727,
+          "market_value": 25850.0,
+          "unrealized": 0.0,
+          "unrealized_pct": 0.0
         }
       ]
     }
